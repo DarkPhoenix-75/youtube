@@ -1,0 +1,36 @@
+ @font-face {
+     font-family: "Buttermilk";
+     src: url(./Buttermilk.ttf);
+ }
+
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ html,
+ body {
+     height: 100%;
+     width: 100%;
+ }
+
+ #bg {
+     height: 100%;
+     width: 100%;
+     background-image: url(./moon2.webp);
+     background-size: cover;
+     background-position: center;
+ }
+
+ h1 {
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     font-family: "Buttermilk",sans-serif;
+     font-weight: 100;
+     font-size: 110px;
+     color: rgb(236, 219, 29);
+     mix-blend-mode: difference;
+ }
